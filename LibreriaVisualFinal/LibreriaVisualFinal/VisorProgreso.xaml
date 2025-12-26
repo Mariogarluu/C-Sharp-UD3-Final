@@ -1,0 +1,16 @@
+﻿<UserControl x:Class="LibreriaVisualFinal.VisorProgreso"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             mc:Ignorable="d" 
+             d:DesignHeight="60" d:DesignWidth="300">
+    <StackPanel VerticalAlignment="Center">
+        <TextBlock Text="{Binding MensajeAccion, RelativeSource={RelativeSource AncestorType=UserControl}}" 
+                   HorizontalAlignment="Center" Margin="0,0,0,5" FontWeight="SemiBold"
+                   Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=UserControl}}"/>
+        <ProgressBar Value="{Binding ProgresoValor, RelativeSource={RelativeSource AncestorType=UserControl}}" 
+                     Height="10" Minimum="0" Maximum="100" 
+                     BorderThickness="0" Background="#333" Foreground="#E50914"/>
+    </StackPanel>
+</UserControl>

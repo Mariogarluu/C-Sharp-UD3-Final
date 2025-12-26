@@ -1,0 +1,146 @@
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\Proyecto_Series.exe
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\Proyecto_Series.deps.json
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\Proyecto_Series.runtimeconfig.json
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\Proyecto_Series.dll
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\Proyecto_Series.pdb
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\SQLitePCLRaw.batteries_v2.dll
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\SQLitePCLRaw.core.dll
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\System.Data.SQLite.dll
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-musl-riscv64\native\libe_sqlite3.so
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-riscv64\native\libe_sqlite3.so
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.csproj.AssemblyReference.cache
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series_MarkupCompile.cache
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.g.resources
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.AssemblyInfoInputs.cache
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.AssemblyInfo.cs
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.csproj.CoreCompileInputs.cache
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.sourcelink.json
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto.398ED7B2.Up2Date
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.dll
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\obj\Debug\net8.0-windows\refint\Proyecto_Series.dll
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.pdb
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.genruntimeconfig.cache
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_Series\Proyecto_Series\obj\Debug\net8.0-windows\ref\Proyecto_Series.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\Proyecto_Series.exe
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\Proyecto_Series.deps.json
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\Proyecto_Series.runtimeconfig.json
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\Proyecto_Series.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\Proyecto_Series.pdb
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\SQLitePCLRaw.batteries_v2.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\SQLitePCLRaw.core.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\System.Data.SQLite.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-musl-riscv64\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-riscv64\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.csproj.AssemblyReference.cache
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series_MarkupCompile.cache
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.g.resources
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.AssemblyInfoInputs.cache
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.AssemblyInfo.cs
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.csproj.CoreCompileInputs.cache
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto.398ED7B2.Up2Date
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\obj\Debug\net8.0-windows\refint\Proyecto_Series.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.pdb
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.genruntimeconfig.cache
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_Final-UD3-C-Sharp\Proyecto_Series\obj\Debug\net8.0-windows\ref\Proyecto_Series.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\Proyecto_Series.exe
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\Proyecto_Series.deps.json
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\Proyecto_Series.runtimeconfig.json
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\Proyecto_Series.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\Proyecto_Series.pdb
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\SQLitePCLRaw.batteries_v2.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\SQLitePCLRaw.core.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\System.Data.SQLite.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-musl-riscv64\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-riscv64\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\bin\Debug\net8.0-windows\LibreriaVisualFinal.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.csproj.AssemblyReference.cache
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series_MarkupCompile.cache
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.g.resources
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.AssemblyInfoInputs.cache
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.AssemblyInfo.cs
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.csproj.CoreCompileInputs.cache
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto.398ED7B2.Up2Date
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\obj\Debug\net8.0-windows\refint\Proyecto_Series.dll
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.pdb
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\obj\Debug\net8.0-windows\Proyecto_Series.genruntimeconfig.cache
+C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\CRUD\Proyecto_Series\obj\Debug\net8.0-windows\ref\Proyecto_Series.dll
