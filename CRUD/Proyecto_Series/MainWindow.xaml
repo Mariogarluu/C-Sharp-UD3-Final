@@ -12,6 +12,18 @@
             <Setter Property="BorderBrush" Value="#555"/>
             <Setter Property="Padding" Value="5"/>
         </Style>
+
+        <Style TargetType="ComboBox">
+            <Setter Property="Background" Value="#252525"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderBrush" Value="#555"/>
+        </Style>
+
+        <Style TargetType="ComboBoxItem">
+            <Setter Property="Background" Value="#252525"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderThickness" Value="0"/>
+        </Style>
     </Window.Resources>
 
     <Grid Margin="15">
@@ -51,26 +63,6 @@
                       Foreground="White" BorderThickness="0" HeadersVisibility="Column"
                       GridLinesVisibility="Horizontal" HorizontalGridLinesBrush="#333"
                       SelectionChanged="DgSeries_SelectionChanged">
-                <DataGrid.Resources>
-                    <Style TargetType="DataGridColumnHeader">
-                        <Setter Property="Background" Value="#141414"/>
-                        <Setter Property="Foreground" Value="Gray"/>
-                        <Setter Property="Padding" Value="10,5"/>
-                    </Style>
-                    <Style TargetType="DataGridCell">
-                        <Setter Property="Padding" Value="10"/>
-                        <Setter Property="Template">
-                            <Setter.Value>
-                                <ControlTemplate TargetType="DataGridCell">
-                                    <Border Padding="{TemplateBinding Padding}" Background="{TemplateBinding Background}">
-                                        <ContentPresenter />
-                                    </Border>
-                                </ControlTemplate>
-                            </Setter.Value>
-                        </Setter>
-                    </Style>
-                </DataGrid.Resources>
-
                 <DataGrid.Columns>
                     <DataGridTextColumn Header="Título" Binding="{Binding Titulo}" Width="*" FontWeight="SemiBold"/>
                     <DataGridTextColumn Header="Plataforma" Binding="{Binding Plataforma}" Width="100"/>
@@ -85,9 +77,15 @@
             <Border Background="#E50914" Height="5" VerticalAlignment="Top"/>
             <StackPanel Margin="20">
 
-                <TextBlock Text="Panel de Control" Foreground="Gray" FontSize="12" Margin="0,0,0,5"/>
-                <final:VisorProgreso x:Name="miVisor" Margin="0,0,0,10" Foreground="#AAA"/>
-                <final:BotonVisual x:Name="btnAccionUD3" Content="SINCRONIZAR" Height="35" Margin="0,0,0,20"/>
+                <TextBlock Text="Panel de Control (UD3)" Foreground="Gray" FontSize="12" Margin="0,0,0,5"/>
+
+                <final:VisorProgreso x:Name="miVisor" Margin="0,0,0,15" Height="50" Foreground="#EEE"/>
+
+                <final:BotonVisual x:Name="btnAccionUD3" 
+                                   Content="Sincronizar (Color Test)" 
+                                   Height="40" 
+                                   Margin="0,0,0,25"/>
+
                 <Separator Background="#444" Margin="0,0,0,20"/>
                 <TextBlock Text="Detalles de Serie" FontSize="18" FontWeight="Bold" Margin="0,0,0,20"/>
 

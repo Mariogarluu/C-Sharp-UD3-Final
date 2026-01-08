@@ -1,12 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "G29debvZ2fk=",
+  "dgSpecHash": "es8dGDJ3xzo=",
   "success": true,
-  "projectFilePath": "C:\\Users\\mario\\Desktop\\Programacion\\DAM\\Desarrollo Interfaces\\Proyecto_final-UD3\\LibreriaVisualFinal\\LibreriaVisualFinal\\LibreriaVisualFinal.csproj",
-  "expectedPackageFiles": [
-    "C:\\Users\\mario\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.22\\microsoft.windowsdesktop.app.ref.8.0.22.nupkg.sha512",
-    "C:\\Users\\mario\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.22\\microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
-    "C:\\Users\\mario\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.22\\microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512"
-  ],
+  "projectFilePath": "C:\\Users\\mgarluq1102\\Desktop\\Desarrollo-de-Interfaces\\C#\\Proyecto_UD3\\LibreriaVisualFinal\\LibreriaVisualFinal\\LibreriaVisualFinal.csproj",
+  "expectedPackageFiles": [],
   "logs": []
 }

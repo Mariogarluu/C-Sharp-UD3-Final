@@ -19,16 +19,25 @@ namespace CatalogoSeries
             CargarCategorias();
             CargarTodasLasSeries();
 
-            // Suscripción Evento UD3
-            btnAccionUD3.Click += BtnAccionUD3_Click;
+            // Suscripción al botón "Examen" (CustomControl)
+            // Si el botón está en el XAML, nos suscribimos
+            if (btnAccionUD3 != null)
+            {
+                btnAccionUD3.Click += BtnAccionUD3_Click;
+            }
         }
 
+        // --- LÓGICA DEL EXAMEN: BOTÓN SINCRONIZAR ---
+        // Al pulsar este, el botón cambia de color (él solito) 
+        // y nosotros actualizamos el visor (reloj y barra).
         private void BtnAccionUD3_Click(object sender, RoutedEventArgs e)
         {
-            miVisor.MensajeAccion = $"Sync iniciada: {DateTime.Now:HH:mm:ss}";
+            miVisor.MensajeAccion = $"Sync Manual: {DateTime.Now:HH:mm:ss}";
             Random rnd = new Random();
-            miVisor.ProgresoValor = rnd.Next(0, 101);
+            miVisor.ProgresoValor = rnd.Next(10, 101); // Mueve la barra
         }
+
+        // --- LÓGICA CRUD NORMAL ---
 
         private void CargarCategorias()
         {
@@ -169,7 +178,13 @@ namespace CatalogoSeries
                 }
             }
 
+            // También actualizamos el visor al guardar, para que se vea bonito
+            miVisor.MensajeAccion = $"Guardado: {DateTime.Now:HH:mm:ss}";
+            miVisor.ProgresoValor = 100;
+            UpdateLayout();
+
             MessageBox.Show("Guardado con éxito.", "Info");
+
             LimpiarFormulario();
             int? catId = lbCategorias.SelectedValue as int?;
             CargarSeries(catId, txtBuscar.Text);

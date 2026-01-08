@@ -16,3 +16,22 @@ C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3
 C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\LibreriaVisualFinal\LibreriaVisualFinal\obj\Debug\net8.0-windows\refint\LibreriaVisualFinal.dll
 C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\LibreriaVisualFinal\LibreriaVisualFinal\obj\Debug\net8.0-windows\LibreriaVisualFinal.pdb
 C:\Users\mario\Desktop\Programacion\DAM\Desarrollo Interfaces\Proyecto_final-UD3\LibreriaVisualFinal\LibreriaVisualFinal\obj\Debug\net8.0-windows\ref\LibreriaVisualFinal.dll
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_UD3\LibreriaVisualFinal\LibreriaVisualFinal\bin\Debug\net8.0-windows\LibreriaVisualFinal.deps.json
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_UD3\LibreriaVisualFinal\LibreriaVisualFinal\bin\Debug\net8.0-windows\LibreriaVisualFinal.dll
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_UD3\LibreriaVisualFinal\LibreriaVisualFinal\bin\Debug\net8.0-windows\LibreriaVisualFinal.pdb
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_UD3\LibreriaVisualFinal\LibreriaVisualFinal\obj\Debug\net8.0-windows\VisorProgreso.baml
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_UD3\LibreriaVisualFinal\LibreriaVisualFinal\obj\Debug\net8.0-windows\VisorProgreso.g.cs
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_UD3\LibreriaVisualFinal\LibreriaVisualFinal\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_UD3\LibreriaVisualFinal\LibreriaVisualFinal\obj\Debug\net8.0-windows\LibreriaVisualFinal_MarkupCompile.cache
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_UD3\LibreriaVisualFinal\LibreriaVisualFinal\obj\Debug\net8.0-windows\LibreriaVisualFinal_MarkupCompile.lref
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_UD3\LibreriaVisualFinal\LibreriaVisualFinal\obj\Debug\net8.0-windows\Themes\Generic.baml
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_UD3\LibreriaVisualFinal\LibreriaVisualFinal\obj\Debug\net8.0-windows\LibreriaVisualFinal.g.resources
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_UD3\LibreriaVisualFinal\LibreriaVisualFinal\obj\Debug\net8.0-windows\LibreriaVisualFinal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_UD3\LibreriaVisualFinal\LibreriaVisualFinal\obj\Debug\net8.0-windows\LibreriaVisualFinal.AssemblyInfoInputs.cache
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_UD3\LibreriaVisualFinal\LibreriaVisualFinal\obj\Debug\net8.0-windows\LibreriaVisualFinal.AssemblyInfo.cs
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_UD3\LibreriaVisualFinal\LibreriaVisualFinal\obj\Debug\net8.0-windows\LibreriaVisualFinal.csproj.CoreCompileInputs.cache
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_UD3\LibreriaVisualFinal\LibreriaVisualFinal\obj\Debug\net8.0-windows\LibreriaVisualFinal.sourcelink.json
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_UD3\LibreriaVisualFinal\LibreriaVisualFinal\obj\Debug\net8.0-windows\LibreriaVisualFinal.dll
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_UD3\LibreriaVisualFinal\LibreriaVisualFinal\obj\Debug\net8.0-windows\refint\LibreriaVisualFinal.dll
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_UD3\LibreriaVisualFinal\LibreriaVisualFinal\obj\Debug\net8.0-windows\LibreriaVisualFinal.pdb
+C:\Users\mgarluq1102\Desktop\Desarrollo-de-Interfaces\C#\Proyecto_UD3\LibreriaVisualFinal\LibreriaVisualFinal\obj\Debug\net8.0-windows\ref\LibreriaVisualFinal.dll
